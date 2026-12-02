@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-05-20T20:19:01.669346Z",
+  "lastUpdated": "2026-12-02T09:57:41.102468Z",
   "campaigns": {
     "labyrinth": {
       "patrons": [
@@ -16,18 +16,6 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "9fbe9c49-2ce7-4ad3-b5e2-f76a5f149e17",
-          "months": 1,
-          "name": "DysOkami",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "7a83498c-a018-4743-ac1f-3369424520c4",
-          "months": 1,
-          "name": "4PointDragon",
-          "tier": "COPPER"
-        },
-        {
           "uuid": "80a3fb0c-52b4-491f-9588-9d60ef6a5327",
           "months": 1,
           "name": "CoolProGlasses",
@@ -40,9 +28,27 @@
           "tier": "COPPER"
         },
         {
+          "uuid": "9fbe9c49-2ce7-4ad3-b5e2-f76a5f149e17",
+          "months": 1,
+          "name": "DysOkami",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "7a83498c-a018-4743-ac1f-3369424520c4",
+          "months": 1,
+          "name": "4PointDragon",
+          "tier": "COPPER"
+        },
+        {
           "uuid": "75594525-a3f7-4249-ba10-b9aea8c072e9",
           "months": 1,
           "name": "Monteywillfred28",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "826f1c4f-222a-4615-bf69-e25257ac7777",
+          "months": 1,
+          "name": "AwsomeDude2476",
           "tier": "COPPER"
         },
         {
@@ -55,12 +61,6 @@
           "uuid": "8834f2b2-48d2-4783-8f7b-92d3d8305ad9",
           "months": 1,
           "name": "Eisking2",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "826f1c4f-222a-4615-bf69-e25257ac7777",
-          "months": 1,
-          "name": "AwsomeDude2476",
           "tier": "COPPER"
         },
         {
@@ -182,36 +182,6 @@
           "tier": "IRON"
         },
         {
-          "uuid": "2af7a0e0-3831-4b2e-8e0f-1931cb5839c5",
-          "months": 1,
-          "name": "RamenJack",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "9ba262f1-3b9d-4fac-ba53-86d73bdd33e4",
-          "months": 1,
-          "name": "Daleth",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "d7639ce6-eae5-4fed-86e9-505f0bb43236",
-          "months": 2,
-          "name": "Handsome_Toast",
-          "tier": "IRON"
-        },
-        {
-          "uuid": "51639490-bd76-45fb-9c4e-6de5a840074c",
-          "months": 2,
-          "name": "Jackmann527",
-          "tier": "IRON"
-        },
-        {
-          "uuid": "309b2cf6-caa1-4c9a-912d-7b4be827dc8c",
-          "months": 4,
-          "name": "Killerjerick",
-          "tier": "DIAMOND"
-        },
-        {
           "uuid": "4a202fb7-cfd1-47ae-ab36-b0b525406b74",
           "months": 1,
           "name": "Derivas",
@@ -224,28 +194,10 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "7b759bd0-afb2-4461-a73b-53bb19b740d6",
-          "months": 1,
-          "name": "Sam_is_a_human",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "74496033-e964-4608-b793-d64419064b55",
+          "uuid": "51639490-bd76-45fb-9c4e-6de5a840074c",
           "months": 2,
-          "name": "Turfbandit",
+          "name": "Jackmann527",
           "tier": "IRON"
-        },
-        {
-          "uuid": "9fbe9c49-2ce7-4ad3-b5e2-f76a5f149e17",
-          "months": 3,
-          "name": "DysOkami",
-          "tier": "GOLD"
-        },
-        {
-          "uuid": "dc540ed5-402d-4c65-bca6-7c32d24a6a2b",
-          "months": 3,
-          "name": "LowReso1ution",
-          "tier": "GOLD"
         },
         {
           "uuid": "70992b72-8c0e-44d8-92c0-026301d058ee",
@@ -254,15 +206,27 @@
           "tier": "IRON"
         },
         {
-          "uuid": "aa7bba36-7cb7-4e57-a131-595c784fd478",
-          "months": 1,
-          "name": "Fungoolius",
-          "tier": "COPPER"
+          "uuid": "d7639ce6-eae5-4fed-86e9-505f0bb43236",
+          "months": 2,
+          "name": "Handsome_Toast",
+          "tier": "IRON"
         },
         {
-          "uuid": "7a83498c-a018-4743-ac1f-3369424520c4",
+          "uuid": "80a3fb0c-52b4-491f-9588-9d60ef6a5327",
+          "months": 3,
+          "name": "CoolProGlasses",
+          "tier": "GOLD"
+        },
+        {
+          "uuid": "74496033-e964-4608-b793-d64419064b55",
           "months": 2,
-          "name": "4PointDragon",
+          "name": "Turfbandit",
+          "tier": "IRON"
+        },
+        {
+          "uuid": "983cf5a8-377d-4685-843b-96d67b4fd856",
+          "months": 2,
+          "name": "viiizee",
           "tier": "IRON"
         },
         {
@@ -272,10 +236,22 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "983cf5a8-377d-4685-843b-96d67b4fd856",
-          "months": 2,
-          "name": "viiizee",
-          "tier": "IRON"
+          "uuid": "309b2cf6-caa1-4c9a-912d-7b4be827dc8c",
+          "months": 4,
+          "name": "Killerjerick",
+          "tier": "DIAMOND"
+        },
+        {
+          "uuid": "7b759bd0-afb2-4461-a73b-53bb19b740d6",
+          "months": 1,
+          "name": "Sam_is_a_human",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "dc540ed5-402d-4c65-bca6-7c32d24a6a2b",
+          "months": 3,
+          "name": "LowReso1ution",
+          "tier": "GOLD"
         },
         {
           "uuid": "f2d2d9a9-2b90-4d31-9b2d-84c0a6374fe9",
@@ -284,10 +260,22 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "80a3fb0c-52b4-491f-9588-9d60ef6a5327",
-          "months": 3,
-          "name": "CoolProGlasses",
-          "tier": "GOLD"
+          "uuid": "9ba262f1-3b9d-4fac-ba53-86d73bdd33e4",
+          "months": 1,
+          "name": "Daleth",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "aa7bba36-7cb7-4e57-a131-595c784fd478",
+          "months": 1,
+          "name": "Fungoolius",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "2af7a0e0-3831-4b2e-8e0f-1931cb5839c5",
+          "months": 1,
+          "name": "RamenJack",
+          "tier": "COPPER"
         },
         {
           "uuid": "a214fe84-6418-4bbd-9b7e-b2aa48d43527",
@@ -296,21 +284,33 @@
           "tier": "GOLD"
         },
         {
+          "uuid": "9fbe9c49-2ce7-4ad3-b5e2-f76a5f149e17",
+          "months": 3,
+          "name": "DysOkami",
+          "tier": "GOLD"
+        },
+        {
+          "uuid": "7a83498c-a018-4743-ac1f-3369424520c4",
+          "months": 2,
+          "name": "4PointDragon",
+          "tier": "IRON"
+        },
+        {
+          "uuid": "08f2a0e5-b3c4-4c4a-a83d-52a66ee5dea0",
+          "months": 1,
+          "name": "Topsideauto125",
+          "tier": "COPPER"
+        },
+        {
           "uuid": "75594525-a3f7-4249-ba10-b9aea8c072e9",
           "months": 3,
           "name": "Monteywillfred28",
           "tier": "GOLD"
         },
         {
-          "uuid": "438b9b6d-a143-45df-a0b8-e0bba5367f39",
+          "uuid": "3ed36886-4524-4162-9924-262e71b929f6",
           "months": 1,
-          "name": "P1vka",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "ea0b15c0-bc2c-47cf-b4f5-2ba063e5aa51",
-          "months": 1,
-          "name": "SnifflsLuvsU",
+          "name": "Waasoo",
           "tier": "COPPER"
         },
         {
@@ -320,9 +320,15 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "f50ac1e8-b73a-4c7f-8f89-b4a869f54976",
+          "uuid": "ea0b15c0-bc2c-47cf-b4f5-2ba063e5aa51",
+          "months": 1,
+          "name": "SnifflsLuvsU",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "826f1c4f-222a-4615-bf69-e25257ac7777",
           "months": 2,
-          "name": "vitusb",
+          "name": "AwsomeDude2476",
           "tier": "IRON"
         },
         {
@@ -332,10 +338,22 @@
           "tier": "DIAMOND"
         },
         {
-          "uuid": "e96c7c06-1e00-424a-a1ee-4be8ee00d59f",
+          "uuid": "f14cfea3-4038-43ee-bceb-8ff8b6831e03",
           "months": 1,
-          "name": "_SkyeTheLimit_",
+          "name": "Agent_Lawbook",
           "tier": "COPPER"
+        },
+        {
+          "uuid": "c3160420-61d3-4b21-9fb5-3d2eabba2615",
+          "months": 1,
+          "name": "BenTheMelon101",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "de6097d6-918d-45c7-9d04-b931a056cdb0",
+          "months": 3,
+          "name": "Darkmega18",
+          "tier": "GOLD"
         },
         {
           "uuid": "8834f2b2-48d2-4783-8f7b-92d3d8305ad9",
@@ -344,9 +362,9 @@
           "tier": "DIAMOND"
         },
         {
-          "uuid": "f14cfea3-4038-43ee-bceb-8ff8b6831e03",
+          "uuid": "e96c7c06-1e00-424a-a1ee-4be8ee00d59f",
           "months": 1,
-          "name": "Agent_Lawbook",
+          "name": "_SkyeTheLimit_",
           "tier": "COPPER"
         },
         {
@@ -356,10 +374,10 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "148aa019-4f74-4093-b479-3105ff69eb4c",
-          "months": 3,
-          "name": "rove101",
-          "tier": "GOLD"
+          "uuid": "f8438eda-ddf1-4bc9-8ca0-cb162c174eeb",
+          "months": 1,
+          "name": "_0lly_",
+          "tier": "COPPER"
         },
         {
           "uuid": "6b3ecc1c-9055-4da5-8382-f4d02bf1c79f",
@@ -368,57 +386,27 @@
           "tier": "IRON"
         },
         {
-          "uuid": "826f1c4f-222a-4615-bf69-e25257ac7777",
-          "months": 2,
-          "name": "AwsomeDude2476",
-          "tier": "IRON"
-        },
-        {
-          "uuid": "de6097d6-918d-45c7-9d04-b931a056cdb0",
+          "uuid": "148aa019-4f74-4093-b479-3105ff69eb4c",
           "months": 3,
-          "name": "Darkmega18",
+          "name": "rove101",
           "tier": "GOLD"
         },
         {
-          "uuid": "c3160420-61d3-4b21-9fb5-3d2eabba2615",
+          "uuid": "438b9b6d-a143-45df-a0b8-e0bba5367f39",
           "months": 1,
-          "name": "BenTheMelon101",
+          "name": "P1vka",
           "tier": "COPPER"
         },
         {
-          "uuid": "3ed36886-4524-4162-9924-262e71b929f6",
-          "months": 1,
-          "name": "Waasoo",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "f8438eda-ddf1-4bc9-8ca0-cb162c174eeb",
-          "months": 1,
-          "name": "_0lly_",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "08f2a0e5-b3c4-4c4a-a83d-52a66ee5dea0",
-          "months": 1,
-          "name": "Topsideauto125",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "5aec56aa-64f1-4b75-a387-27ac3a9cf38e",
+          "uuid": "f50ac1e8-b73a-4c7f-8f89-b4a869f54976",
           "months": 2,
-          "name": "jimcerberus",
+          "name": "vitusb",
           "tier": "IRON"
         },
         {
-          "uuid": "ed39a752-fdb1-4cc9-8e57-0a83d7b60bd9",
+          "uuid": "6c71fcac-9eee-4119-aade-c60f4cca4615",
           "months": 1,
-          "name": "JakShirrak",
-          "tier": "COPPER"
-        },
-        {
-          "uuid": "bb6864e5-e6bc-443d-b182-fd89308c4a66",
-          "months": 1,
-          "name": "Chaos_Core135",
+          "name": "Viksune",
           "tier": "COPPER"
         },
         {
@@ -440,9 +428,21 @@
           "tier": "COPPER"
         },
         {
-          "uuid": "6c71fcac-9eee-4119-aade-c60f4cca4615",
+          "uuid": "ed39a752-fdb1-4cc9-8e57-0a83d7b60bd9",
           "months": 1,
-          "name": "Viksune",
+          "name": "JakShirrak",
+          "tier": "COPPER"
+        },
+        {
+          "uuid": "5aec56aa-64f1-4b75-a387-27ac3a9cf38e",
+          "months": 2,
+          "name": "jimcerberus",
+          "tier": "IRON"
+        },
+        {
+          "uuid": "bb6864e5-e6bc-443d-b182-fd89308c4a66",
+          "months": 1,
+          "name": "Chaos_Core135",
           "tier": "COPPER"
         },
         {
