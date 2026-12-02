@@ -98,7 +98,8 @@
     "whimper_lantern"
   ],
   "cf8bea30-916d-46bf-8929-0239865ac748": [
-    "repulsor_golden"
+    "repulsor_golden",
+    "whimper_lantern"
   ],
   "e07d5e1f-4a9e-462b-8ed8-07718e2442b9": [
     "whimper_lantern"
@@ -315,7 +316,13 @@
     "copper_creep_butler",
     "whimper_lantern"
   ],
+  "1b1b3e04-a70e-4fe1-9c64-7230ab759eda": [
+    "whimper_lantern"
+  ],
   "b4b20e0d-81af-42e4-bc54-7ce9d04c8fc6": [
+    "whimper_lantern"
+  ],
+  "a17a3977-e60e-4c54-a5f4-8d47eebadf95": [
     "whimper_lantern"
   ],
   "4555ac47-bd0b-4973-b819-468f64649682": [
@@ -442,7 +449,8 @@
     "copper_creep_butler"
   ],
   "7781eba8-cdec-458b-b27a-48c29074cd2f": [
-    "repulsor_golden"
+    "repulsor_golden",
+    "whimper_lantern"
   ],
   "255e63e6-aeb4-4ad3-9ab1-b5df9d4de31d": [
     "copper_creep_butler"
