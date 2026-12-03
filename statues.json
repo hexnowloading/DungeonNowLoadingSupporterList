@@ -99,7 +99,7 @@
           "uuid": "3529b30f-1ad7-4b1a-b5c0-a7f2684157f9"
         },
         {
-          "months": 8,
+          "months": 9,
           "name": "DysOkami",
           "tier": "DIAMOND",
           "uuid": "9fbe9c49-2ce7-4ad3-b5e2-f76a5f149e17"
@@ -831,5 +831,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-02T11:21:19.644946Z"
+  "lastUpdated": "2026-12-03T01:01:14.717773Z"
 }
