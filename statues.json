@@ -189,7 +189,7 @@
           "uuid": "90f1c836-c985-47a5-949f-91b62236271f"
         },
         {
-          "months": 8,
+          "months": 9,
           "name": "Kyrinon",
           "tier": "DIAMOND",
           "uuid": "4e533436-0fac-49aa-9f34-0e94a415d80c"
@@ -831,5 +831,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-05T18:08:24.696435Z"
+  "lastUpdated": "2026-12-07T01:02:11.661888Z"
 }
