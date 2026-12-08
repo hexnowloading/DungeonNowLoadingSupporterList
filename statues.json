@@ -81,7 +81,7 @@
           "uuid": "07d0b68f-7819-45ef-86e9-766fbebbf4a8"
         },
         {
-          "months": 8,
+          "months": 9,
           "name": "Fireant4",
           "tier": "DIAMOND",
           "uuid": "2c28c7d1-92b4-431e-9a60-d16d91045b7c"
@@ -831,5 +831,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-07T01:02:11.661888Z"
+  "lastUpdated": "2026-12-08T16:01:32.386599Z"
 }
