@@ -183,7 +183,7 @@
           "uuid": "8834f2b2-48d2-4783-8f7b-92d3d8305ad9"
         },
         {
-          "months": 8,
+          "months": 9,
           "name": "SomeGuyWWifi",
           "tier": "DIAMOND",
           "uuid": "90f1c836-c985-47a5-949f-91b62236271f"
@@ -831,5 +831,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-08T16:01:32.386599Z"
+  "lastUpdated": "2026-12-09T01:02:21.598024Z"
 }
