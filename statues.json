@@ -75,7 +75,7 @@
           "uuid": "93bcb4eb-e537-48ad-b9e8-e45923710dee"
         },
         {
-          "months": 8,
+          "months": 9,
           "name": "PH0B0SSS",
           "tier": "DIAMOND",
           "uuid": "07d0b68f-7819-45ef-86e9-766fbebbf4a8"
@@ -135,7 +135,7 @@
           "uuid": "0e58fbfa-ffc5-48c3-969c-69c12ef0038f"
         },
         {
-          "months": 9,
+          "months": 10,
           "name": "Anaxos",
           "tier": "DIAMOND",
           "uuid": "72eedebf-37d9-4a89-89fd-c57156d90bd1"
@@ -831,5 +831,5 @@
       ]
     }
   },
-  "lastUpdated": "2026-12-09T01:02:21.598024Z"
+  "lastUpdated": "2026-12-10T01:02:39.007974Z"
 }
